@@ -2,9 +2,7 @@
 
 **Autoregressive Transformers for Online Egocentric Gaze Estimation** · TMLR
 
-> **[Project page](https://jiali-home.github.io/argaze/)** · [New code repository](https://github.com/jiali-home/ARGaze-TMLR) (currently private)
->
-> Development has moved to ARGaze-TMLR. Visit the project page for public release updates. The new repository link works only for collaborators until public release.
+> Development has moved to **[ARGaze-TMLR](https://github.com/jiali-home/ARGaze-TMLR)**. Follow the [project page](https://jiali-home.github.io/argaze/) for release updates.
 
 This repository preserves an earlier version of the training and evaluation code. The instructions below apply to this version. Its configurations and data splits may differ from those used for the final paper.
 
