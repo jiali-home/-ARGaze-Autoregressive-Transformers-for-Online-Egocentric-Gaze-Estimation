@@ -1,8 +1,12 @@
 # ARGaze
 
-Public release for **ARGaze: Autoregressive Transformers for Online Egocentric Gaze Estimation**.
+**Autoregressive Transformers for Online Egocentric Gaze Estimation** · TMLR
 
-This repository contains the core training and evaluation code for the final ARGaze model used in the paper. Checkpoints are distributed separately through a Hugging Face model repository.
+> **[Project page](https://jiali-home.github.io/argaze/)** · [New code repository](https://github.com/jiali-home/ARGaze-TMLR) (currently private)
+>
+> Development has moved to ARGaze-TMLR. Visit the project page for public release updates. The new repository link works only for collaborators until public release.
+
+This repository preserves an earlier version of the training and evaluation code. The instructions below apply to this version. Its configurations and data splits may differ from those used for the final paper.
 
 ## Contents
 
